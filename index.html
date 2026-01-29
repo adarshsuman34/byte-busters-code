@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'%3e%3crect width='256' height='256' fill='%231A202C'/%3e%3cdefs%3e%3clinearGradient id='f' x1='128' y1='24' x2='128' y2='88' gradientUnits='userSpaceOnUse'%3e%3cstop stop-color='%2523FDB813' /%3e%3cstop offset='1' stop-color='%2523F47721' /%3e%3c/linearGradient%3e%3c/defs%3e%3cpath d='M241.6 158.4C224 147.2 188.8 147.2 169.6 158.4L169.6 172.8C188.8 161.6 224 161.6 241.6 172.8V158.4Z M86.4 158.4C104 147.2 139.2 147.2 158.4 158.4L158.4 172.8C139.2 161.6 104 161.6 86.4 172.8V158.4Z M14.4 158.4C32 147.2 67.2 147.2 86.4 158.4L86.4 172.8C67.2 161.6 32 161.6 14.4 172.8V158.4Z M169.6 158.4C152 147.2 116.8 147.2 97.6 158.4L97.6 172.8C116.8 161.6 152 161.6 169.6 172.8V158.4Z M112 112H144V128H112V112Z M108.8 96C108.8 86.4 147.2 86.4 147.2 96H108.8Z M112 132H144V232C136 236 120 236 112 232V132Z' fill='%2523E0E0E0'/%3e%3cpath d='M128 24C128 24 107.2 56 128 88C128 88 148.8 56 128 24Z M112 56C104 64 104 80 112 88H128C144 80 144 64 128 56C120 48 112 56 112 56Z' fill='url(%2523f)'/%3e%3c/svg%3e" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MargAI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class'
+      }
+    </script>
+    <style>
+      body {
+        font-family: 'Google Sans', sans-serif;
+      }
+      .pulse-ring {
+        box-shadow: 0 0 0 0 rgba(96, 165, 250, 0.7);
+        animation: pulse 1.5s infinite cubic-bezier(0.66, 0, 0, 1);
+      }
+      @keyframes pulse {
+        to {
+          box-shadow: 0 0 0 12px rgba(96, 165, 250, 0);
+        }
+      }
+      @keyframes slide-in-fade-in {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .message-animate {
+        animation: slide-in-fade-in 0.3s ease-out forwards;
+      }
+    </style>
+
+<link rel="stylesheet" href="/index.css">
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0",
+    "marked": "https://cdn.jsdelivr.net/npm/marked@13.0.2/lib/marked.esm.js",
+    "@supabase/supabase-js": "https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/byte-busters-code/assets/index-D1xyhfxA.js"></script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
