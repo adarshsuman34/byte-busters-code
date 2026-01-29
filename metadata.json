@@ -1,0 +1,7 @@
+{
+  "name": "MargAI",
+  "description": "An AI-powered chatbot designed to guide 11th-12th grade students on streams, colleges, and careers, tailored for PSEB schools. Users can ask questions and receive instant, personalized advice via text or voice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
